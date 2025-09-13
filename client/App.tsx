@@ -17,7 +17,7 @@ const queryClient = new QueryClient();
 
 function Header() {
   const logoUrl =
-    "https://cdn.builder.io/api/v1/image/assets%2F2711b768900f460f84e959042bd91f7e%2F3293657936e64761b5d866e8d5d775b7?format=webp&width=800";
+    "https://cdn.builder.io/api/v1/image/assets%2Fc692190cfd69486380fecff59911b51b%2F52cfa9fa715049a49469c1473e1a313e";
   const nav = [
     { to: "/", label: "Home" },
     { to: "/about", label: "About" },
@@ -27,7 +27,7 @@ function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black/30 backdrop-blur supports-[backdrop-filter]:bg-black/40">
       <div className="container flex h-16 items-center justify-between">
-        <Link to="/" className="flex items-center gap-3">
+        <a href="https://ff745895173d4451959ac249dc95eacf-083acbb5-5681-4b40-a829-d8ac19.fly.dev/" className="flex items-center gap-3">
           <img
             src={logoUrl}
             alt="RadutVerse logo"
@@ -36,7 +36,7 @@ function Header() {
           <span className="text-white font-extrabold tracking-tight text-lg">
             RadutVerse
           </span>
-        </Link>
+        </a>
         <nav className="hidden md:flex items-center gap-8">
           {nav.map((n) => (
             <Link
