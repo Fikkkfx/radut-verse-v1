@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 export default function Index() {
   const logoUrl =
-    "https://cdn.builder.io/api/v1/image/assets%2F2711b768900f460f84e959042bd91f7e%2F3293657936e64761b5d866e8d5d775b7?format=webp&width=800";
+    "https://cdn.builder.io/api/v1/image/assets%2Fc692190cfd69486380fecff59911b51b%2F52cfa9fa715049a49469c1473e1a313e";
 
   return (
     <PageSection className="text-white">
