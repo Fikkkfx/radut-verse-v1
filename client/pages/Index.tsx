@@ -44,12 +44,6 @@ export default function Index() {
               </Link>
             </div>
           </Reveal>
-          <Reveal delay={400}>
-            <div className="flex items-center gap-3 pt-4">
-              <img src={logoUrl} alt="RadutVerse" className="h-10 w-10 rounded" />
-              <span className="text-sm text-white/60">Theme follows the official RadutVerse logo</span>
-            </div>
-          </Reveal>
         </div>
         <div className="lg:col-span-5">
           <Reveal delay={150}>
