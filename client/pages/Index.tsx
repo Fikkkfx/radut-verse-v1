@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import Reveal from "@/components/Reveal";
+import PageSection from "@/components/PageSection";
 import { Link } from "react-router-dom";
 
 export default function Index() {
@@ -7,12 +8,8 @@ export default function Index() {
     "https://cdn.builder.io/api/v1/image/assets%2F2711b768900f460f84e959042bd91f7e%2F3293657936e64761b5d866e8d5d775b7?format=webp&width=800";
 
   return (
-    <section className="relative overflow-hidden text-white">
-      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-40 left-1/2 h-[48rem] w-[48rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(241,4,121,0.35),transparent)] blur-3xl" />
-        <div className="absolute bottom-[-10rem] right-[-10rem] h-[28rem] w-[28rem] rounded-full bg-[radial-gradient(closest-side,rgba(189,96,120,0.35),transparent)] blur-3xl" />
-      </div>
-      <div className="container grid gap-10 pb-24 pt-24 md:pt-28 lg:grid-cols-12 lg:gap-8">
+    <PageSection className="text-white">
+      <div className="grid gap-10 lg:grid-cols-12 lg:gap-8 w-full">
         <div className="lg:col-span-7 space-y-6">
           <Reveal className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70 backdrop-blur">
             <span className="h-2 w-2 rounded-full bg-primary" /> Live on-chain vibes
@@ -62,6 +59,6 @@ export default function Index() {
           </Reveal>
         </div>
       </div>
-    </section>
+    </PageSection>
   );
 }
