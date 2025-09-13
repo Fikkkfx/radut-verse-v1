@@ -1,4 +1,5 @@
 import Reveal from "@/components/Reveal";
+import PageSection from "@/components/PageSection";
 import { Button } from "@/components/ui/button";
 
 export default function News() {
@@ -24,12 +25,8 @@ export default function News() {
   ];
 
   return (
-    <section className="relative border-t border-white/10">
-      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-40 left-1/2 h-[42rem] w-[42rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(241,4,121,0.25),transparent)] blur-3xl" />
-        <div className="absolute bottom-[-8rem] right-[-8rem] h-[24rem] w-[24rem] rounded-full bg-[radial-gradient(closest-side,rgba(189,96,120,0.25),transparent)] blur-3xl" />
-      </div>
-      <div className="container py-20">
+    <PageSection>
+      <div className="w-full">
         <div className="mb-10 flex items-end justify-between gap-4">
           <div>
             <Reveal>
@@ -61,6 +58,6 @@ export default function News() {
           ))}
         </div>
       </div>
-    </section>
+    </PageSection>
   );
 }
