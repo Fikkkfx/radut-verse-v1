@@ -30,10 +30,14 @@ export default function News() {
         <div className="mb-10 flex items-end justify-between gap-4">
           <div>
             <Reveal>
-              <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Latest News</h1>
+              <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">
+                Latest News
+              </h1>
             </Reveal>
             <Reveal delay={120}>
-              <p className="mt-2 text-white/70">Quick updates on RadutVerse and Web3</p>
+              <p className="mt-2 text-white/70">
+                Quick updates on RadutVerse and Web3
+              </p>
             </Reveal>
           </div>
         </div>

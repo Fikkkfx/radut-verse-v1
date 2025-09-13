@@ -21,7 +21,9 @@ export default function Index() {
           </Reveal>
           <Reveal delay={200}>
             <p className="max-w-xl text-white/70 text-base sm:text-lg">
-              Step into a Web3 world that is elegant and professional. RadutVerse delivers a modern, fast, and easy-to-understand crypto experience for everyone.
+              Step into a Web3 world that is elegant and professional.
+              RadutVerse delivers a modern, fast, and easy-to-understand crypto
+              experience for everyone.
             </p>
           </Reveal>
           <Reveal delay={300}>
@@ -45,7 +47,11 @@ export default function Index() {
         <div className="lg:col-span-5">
           <Reveal delay={150}>
             <div className="relative mx-auto mt-6 aspect-square w-72 max-w-full rounded-2xl border border-white/10 bg-gradient-to-br from-black to-[#1a0b15] p-4 shadow-2xl sm:w-80 lg:mt-0 transition-transform duration-500 hover:-translate-y-1">
-              <img src={logoUrl} alt="RadutVerse logo" className="h-full w-full rounded-xl object-cover" />
+              <img
+                src={logoUrl}
+                alt="RadutVerse logo"
+                className="h-full w-full rounded-xl object-cover"
+              />
             </div>
           </Reveal>
         </div>

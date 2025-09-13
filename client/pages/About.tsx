@@ -7,13 +7,16 @@ export default function About() {
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-12 w-full">
         <div className="lg:col-span-5">
           <Reveal>
-            <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">About RadutVerse</h1>
+            <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">
+              About RadutVerse
+            </h1>
           </Reveal>
           <Reveal delay={120}>
             <p className="mt-4 text-white/70">
-              RadutVerse is an ecosystem focused on a simple and reliable Web3 experience.
-              Minimalist design, intuitive navigation, and access to the latest crypto content make
-              RadutVerse a comfortable place for beginners and web3 enthusiasts alike.
+              RadutVerse is an ecosystem focused on a simple and reliable Web3
+              experience. Minimalist design, intuitive navigation, and access to
+              the latest crypto content make RadutVerse a comfortable place for
+              beginners and web3 enthusiasts alike.
             </p>
           </Reveal>
         </div>

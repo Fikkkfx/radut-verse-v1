@@ -3,10 +3,17 @@ import { cn } from "@/lib/utils";
 
 interface PageSectionProps extends React.HTMLAttributes<HTMLElement> {}
 
-export default function PageSection({ className, children, ...rest }: PageSectionProps) {
+export default function PageSection({
+  className,
+  children,
+  ...rest
+}: PageSectionProps) {
   return (
     <section
-      className={cn("relative overflow-hidden border-t border-white/10", className)}
+      className={cn(
+        "relative overflow-hidden border-t border-white/10",
+        className,
+      )}
       {...rest}
     >
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">

@@ -7,7 +7,9 @@ export default function Team() {
       <div className="w-full">
         <div className="mb-10">
           <Reveal>
-            <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">Core Team</h1>
+            <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">
+              Core Team
+            </h1>
           </Reveal>
           <Reveal delay={120}>
             <p className="mt-2 text-white/70">The people behind RadutVerse</p>
