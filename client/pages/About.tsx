@@ -1,13 +1,10 @@
 import Reveal from "@/components/Reveal";
+import PageSection from "@/components/PageSection";
 
 export default function About() {
   return (
-    <section className="relative border-t border-white/10">
-      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-40 left-1/2 h-[42rem] w-[42rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(241,4,121,0.25),transparent)] blur-3xl" />
-        <div className="absolute bottom-[-8rem] right-[-8rem] h-[24rem] w-[24rem] rounded-full bg-[radial-gradient(closest-side,rgba(189,96,120,0.25),transparent)] blur-3xl" />
-      </div>
-      <div className="container grid gap-10 py-20 lg:grid-cols-12 lg:gap-12">
+    <PageSection>
+      <div className="grid gap-10 lg:grid-cols-12 lg:gap-12 w-full">
         <div className="lg:col-span-5">
           <Reveal>
             <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">About RadutVerse</h1>
@@ -50,6 +47,6 @@ export default function About() {
           ))}
         </div>
       </div>
-    </section>
+    </PageSection>
   );
 }
