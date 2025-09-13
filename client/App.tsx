@@ -5,9 +5,12 @@ import { createRoot } from "react-dom/client";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Outlet, Link } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import About from "./pages/About";
+import Team from "./pages/Team";
+import News from "./pages/News";
 import { Button } from "@/components/ui/button";
 
 const queryClient = new QueryClient();
@@ -16,15 +19,15 @@ function Header() {
   const logoUrl =
     "https://cdn.builder.io/api/v1/image/assets%2F2711b768900f460f84e959042bd91f7e%2F3293657936e64761b5d866e8d5d775b7?format=webp&width=800";
   const nav = [
-    { href: "#home", label: "Home" },
-    { href: "#about", label: "About" },
-    { href: "#team", label: "Team" },
-    { href: "#news", label: "News" },
+    { to: "/", label: "Home" },
+    { to: "/about", label: "About" },
+    { to: "/team", label: "Team" },
+    { to: "/news", label: "News" },
   ];
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black/30 backdrop-blur supports-[backdrop-filter]:bg-black/40">
       <div className="container flex h-16 items-center justify-between">
-        <a href="#home" className="flex items-center gap-3">
+        <Link to="/" className="flex items-center gap-3">
           <img
             src={logoUrl}
             alt="RadutVerse logo"
@@ -33,24 +36,24 @@ function Header() {
           <span className="text-white font-extrabold tracking-tight text-lg">
             RadutVerse
           </span>
-        </a>
+        </Link>
         <nav className="hidden md:flex items-center gap-8">
           {nav.map((n) => (
-            <a
-              key={n.href}
-              href={n.href}
+            <Link
+              key={n.to}
+              to={n.to}
               className="text-sm text-white/70 hover:text-white transition-colors"
             >
               {n.label}
-            </a>
+            </Link>
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <a href="#news" className="hidden sm:block">
+          <Link to="/news" className="hidden sm:block">
             <Button className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_theme(colors.primary.DEFAULT)]">
               Explore RadutVerse
             </Button>
-          </a>
+          </Link>
         </div>
       </div>
     </header>
@@ -88,6 +91,9 @@ const App = () => (
         <Routes>
           <Route element={<Layout />}>
             <Route path="/" element={<Index />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/team" element={<Team />} />
+            <Route path="/news" element={<News />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Route>
