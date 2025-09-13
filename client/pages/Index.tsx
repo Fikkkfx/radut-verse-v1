@@ -11,9 +11,6 @@ export default function Index() {
     <PageSection className="text-white">
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-8 w-full">
         <div className="lg:col-span-7 space-y-6">
-          <Reveal className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/70 backdrop-blur">
-            <span className="h-2 w-2 rounded-full bg-primary" /> Live on-chain vibes
-          </Reveal>
           <Reveal delay={100}>
             <h1 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               RadutVerse
