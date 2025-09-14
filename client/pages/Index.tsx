@@ -12,7 +12,10 @@ export default function Index() {
       <div
         aria-hidden
         className="pointer-events-none absolute inset-y-0 right-0 w-1/2 bg-no-repeat bg-contain bg-right-bottom opacity-90 -z-10"
-        style={{ backgroundImage: "url('https://cdn.builder.io/api/v1/image/assets%2Fc692190cfd69486380fecff59911b51b%2F511edf77620547c8a68be21441335e7d?format=webp&width=800')" }}
+        style={{
+          backgroundImage:
+            "url('https://cdn.builder.io/api/v1/image/assets%2Fc692190cfd69486380fecff59911b51b%2F511edf77620547c8a68be21441335e7d?format=webp&width=800')",
+        }}
       />
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-8 w-full">
         <div className="lg:col-span-7 space-y-6">
