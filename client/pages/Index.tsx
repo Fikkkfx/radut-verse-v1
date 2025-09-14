@@ -9,6 +9,11 @@ export default function Index() {
 
   return (
     <PageSection className="text-white">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-y-0 right-0 w-1/2 bg-no-repeat bg-contain bg-right-bottom opacity-90 -z-10"
+        style={{ backgroundImage: "url('https://cdn.builder.io/api/v1/image/assets%2Fc692190cfd69486380fecff59911b51b%2F5fa001626ca04016abe1beaf1afadcf7?format=webp&width=800')" }}
+      />
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-8 w-full">
         <div className="lg:col-span-7 space-y-6">
           <Reveal delay={100}>
@@ -41,17 +46,6 @@ export default function Index() {
                   View News
                 </Button>
               </Link>
-            </div>
-          </Reveal>
-        </div>
-        <div className="lg:col-span-5">
-          <Reveal delay={150}>
-            <div className="relative mx-auto mt-6 aspect-square w-72 max-w-full rounded-2xl border border-white/10 bg-gradient-to-br from-black to-[#1a0b15] p-4 shadow-2xl sm:w-80 lg:mt-0 transition-transform duration-500 hover:-translate-y-1">
-              <img
-                src={logoUrl}
-                alt="RadutVerse logo"
-                className="h-full w-full rounded-xl object-cover"
-              />
             </div>
           </Reveal>
         </div>
